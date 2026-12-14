@@ -311,7 +311,7 @@ header .pill.prodone{background:rgba(33,181,151,.18);color:#7EE0C8;border-color:
 .lockbtn{background:#E5A11A;color:#0E1A2B}
 #out .cta-neso{background:#fff;border:1px solid #D5DBE5}
 #out .cta-neso a{background:#0E1A2B;color:#fff}
-#out .disc{border-top-color:#D5DBE5}
+#out .disc{border-top-color:#D5DBE5;margin-top:22px}
 .askc{max-width:1216px;margin:26px auto;box-sizing:border-box;border-color:#D5DBE5}
 .askc-btn{color:#0E1A2B}
 #mcard{background:#fff;color:#0E1A2B;border-color:#D5DBE5}
@@ -839,11 +839,7 @@ function run(){
   h+=`<div class="cta-neso"><p><b>Want it lender-ready?</b> NESO\u2019s Capital Stack Model structures the full stack \u2014 sources &amp; uses, debt / equity / credit layering (LIHTC / NMTC / RAD), and a lender-ready summary \u2014 priced in credits, quoted before any work starts.</p><a href="${NESO_CTA}" target="_blank" rel="noopener">Have NESO structure it &rarr;</a></div>`;
 
 
-  h+=`<div class="rowbtns">
-    <button class="smallbtn" id="pinBtn">📌 Pin scenario</button>
-    <button class="smallbtn" id="shareBtn">🔗 Share</button>
-    <button class="smallbtn" id="printBtn">🖨 Lender exhibit ${S.pro?'':'🔒'}</button></div>
-  <p class="disc"><b>Read this:</b> CapStack is an educational planning tool. Credit pricing, program rules, basis math, and layering limits vary by state, year, and deal — every number here is a starting point for conversations with your lender, syndicator, CPA, bond counsel, and attorney, not a substitute for them.</p>`;
+  h+=`<p class="disc"><b>Read this:</b> CapStack is an educational planning tool. Credit pricing, program rules, basis math, and layering limits vary by state, year, and deal — every number here is a starting point for conversations with your lender, syndicator, CPA, bond counsel, and attorney, not a substitute for them.</p>`;
 
   $('results').innerHTML=h;
   $('pinBtn').onclick=()=>{
