@@ -31,7 +31,7 @@
 <link rel="manifest" href='data:application/manifest+json,{"name":"CapStack","short_name":"CapStack","start_url":".","display":"standalone","background_color":"%230d1117","theme_color":"%230d1117","icons":[{"src":"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 512 512%27%3E%3Crect width=%27512%27 height=%27512%27 rx=%27110%27 fill=%27%230d1117%27/%3E%3Crect x=%27110%27 y=%27300%27 width=%27292%27 height=%2778%27 rx=%2722%27 fill=%27%2338bdf8%27/%3E%3Crect x=%27140%27 y=%27206%27 width=%27232%27 height=%2778%27 rx=%2722%27 fill=%27%23eab308%27/%3E%3Crect x=%27172%27 y=%27112%27 width=%27168%27 height=%2778%27 rx=%2722%27 fill=%27%2334d399%27/%3E%3C/svg%3E","sizes":"any","type":"image/svg+xml"}]}'>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="CapStack">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>
 const GA_ID="G-8F80E2D56H";
 if(GA_ID){const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',GA_ID);}
@@ -40,7 +40,7 @@ if(GA_ID){const s=document.createElement('script');s.async=true;s.src='https://w
 :root{--bg:#0d1117;--panel:#11161d;--card:#161d26;--line:#232f3d;--ink:#e9eef4;--dim:#96a6b6;--faint:#5e7080;
 --gold:#eab308;--sky:#38bdf8;--green:#34d399;--bad:#f87171;--purp:#a78bfa;--rose:#fb7185;--orange:#fb923c}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Instrument Sans',system-ui,sans-serif;font-size:15px;line-height:1.55}
 h1,h2,h3,h4{margin:0}
 button,input,select{font-family:inherit}
 a{color:var(--sky)}
@@ -188,7 +188,7 @@ body{background:#fff;color:#000}.bigcard,.play,.step{border-color:#ccc;backgroun
    its own name. The tools are the top of NESO's funnel; a visitor who likes one
    and cannot tell who made it is a lead lost to good work. */
 #logo{position:relative}
-#logo .byneso{display:block;font-family:Inter,system-ui,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.16em;
+#logo .byneso{display:block;font-family:'Instrument Sans',system-ui,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.16em;
   text-transform:uppercase;color:var(--faint,#8698aa);margin-top:1px}
 #logo .byneso a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
 #logo .byneso a:hover{color:var(--ink,#e9eef4);border-bottom-color:currentColor}
@@ -206,6 +206,141 @@ body{background:#fff;color:#000}.bigcard,.play,.step{border-color:#ccc;backgroun
 .askc-btn{display:inline-block;background:var(--gold,#eab308);color:#1a1206;font-weight:800;font-size:13px;
   border-radius:999px;padding:10px 18px;text-decoration:none;margin-top:4px}
 @media print{.askc{display:none!important}}
+
+/* ===== v2.0 (14 Dec 2026, Mallory): the exhibit first, with the sources layered in a dark panel beside it ===== */
+:root{--bg:#E6EAF0;--panel:#fff;--card:#fff;--line:#D5DBE5;--ink:#0E1A2B;--dim:#3E4859;--faint:#5A6478;
+--gold:#E5A11A;--sky:#1D3F8F;--green:#0E7C66;--bad:#C62828}
+body{font-size:15px}
+a{color:#1D3F8F}
+header{background:#0E1A2B;color:#fff;border-bottom:0;height:62px;padding:0 24px}
+header:after{display:none}
+#logo{color:#fff;font-family:Fraunces,serif}
+#logo b{color:#fff}
+#logo .byneso{color:#9AA6BA}
+.hsub{font-size:14.5px;color:#C7CFDC;margin-left:6px}
+@media(max-width:860px){.hsub{display:none}}
+header .pill{background:transparent;color:#C7CFDC;border-color:#3A4860}
+header .pill.pro{background:#E5A11A;color:#0E1A2B;border:0;font-size:14px;padding:9px 15px;border-radius:10px}
+header .pill.prodone{background:rgba(33,181,151,.18);color:#7EE0C8;border-color:#21B597}
+.tagline{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.flow,details.ux-flow,#probar{display:none!important}
+#app{grid-template-columns:minmax(0,1fr) 440px;gap:24px;max-width:1280px;padding:28px 32px 20px;box-sizing:border-box}
+#out{order:1;padding:0;min-width:0}
+#inputs{order:2;background:#0F1623;color:#E8ECF3;border-radius:16px;border:0;padding:22px;position:sticky;top:78px;max-height:calc(100dvh - 94px);
+  --card:#1A2436;--panel:#1A2436;--line:#3A4860;--ink:#fff;--dim:#C7CFDC;--faint:#9AA6BA;--gold:#E5A11A;scrollbar-color:#3A4860 transparent}
+#inputs .lh{font-family:Fraunces,serif;font-weight:700;font-size:26px;color:#fff;margin:0}
+#inputs .lsub{margin:4px 0 14px;font-size:14px;color:#C7CFDC}
+.dealgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dealgrid .wide{grid-column:1/-1}
+.dl{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:#C7CFDC}
+#inputs .tin{font-size:16px;font-weight:600;padding:10px;border-radius:10px;min-width:0}
+#inputs .tin:focus{border-color:#E5A11A;box-shadow:0 0 0 3px rgba(229,161,26,.25)}
+#inputs .lbl{color:#9AA6BA;letter-spacing:.02em;text-transform:none;font-size:13px;margin:14px 0 6px}
+#inputs .seg{min-width:0;flex:1 1 calc(33.3% - 8px);font-size:13px;padding:8px 6px;border-radius:10px}
+#inputs .seg.on{background:#E5A11A;color:#0E1A2B}
+#inputs .mini{color:#9AA6BA;font-size:12.5px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.tile{text-align:left;padding:12px;border-radius:12px;background:transparent;border:2px dashed #3A4860;color:#C7CFDC;display:flex;flex-direction:column;gap:4px;cursor:pointer;min-width:0;transition:border-color .12s}
+.tile:hover{border-color:#5A6A86}
+.tile:focus-visible{outline:3px solid #E5A11A;outline-offset:2px}
+.tile.on{background:#1A2436;border:2px solid var(--sc);color:#fff}
+.tile .tn{font-size:14px;font-weight:700}
+.tile .ta{font-size:17px;font-weight:700;color:#9AA6BA}
+.tile.on .ta{font-family:Fraunces,serif;font-size:19px;color:#fff}
+.tile .th{font-size:13px;line-height:1.35;color:#9AA6BA}
+.tile .tov{margin-top:4px;width:100%;box-sizing:border-box;background:#0F1623;border:1px solid #3A4860;border-radius:8px;color:#fff;padding:7px 8px;font:600 16px 'Instrument Sans',sans-serif;outline:none}
+.tile .tov:focus{border-color:var(--sc)}
+.fixfirst{margin-top:12px;background:#2A1820;border:1px solid #7A2E3E;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;color:#F3D9DE}
+.fixfirst b{color:#FF8A8A}
+#inputs details.asm{background:#1A2436;border-color:#3A4860}
+#inputs details.asm summary{color:#C7CFDC}
+#inputs .exbtn{margin:14px 0 0;border:1px dashed #E5A11A;background:transparent;color:#F2C46A;font-size:14px}
+#inputs .exbanner{margin:10px 0 0;background:rgba(33,181,151,.1);border-color:rgba(33,181,151,.45);color:#C7CFDC}
+#inputs .exbanner b{color:#7EE0C8}
+#runBtn{display:none}
+#miniSum{display:none}
+.sheet{background:#fff;border-radius:6px;box-shadow:0 1px 0 #C9D0DB,0 18px 40px rgba(14,26,43,.12);padding:36px 40px;color:#0E1A2B}
+.sheet.empty{text-align:center;color:#5A6478;padding:60px 30px}
+.sheet p{margin:0}
+.sh-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-bottom:2px solid #0E1A2B;padding-bottom:14px}
+.sh-k{font-size:13px;font-weight:700;color:#5A6478}
+.sh-name{font-family:Fraunces,serif;font-weight:700;font-size:32px;margin:4px 0 0;line-height:1.15}
+.sh-sub{font-size:15px;color:#3E4859;margin-top:4px!important}
+.sh-tdc{text-align:right}
+.sh-big{font-family:Fraunces,serif;font-weight:700;font-size:28px;margin-top:4px!important}
+.sbar{display:flex;height:16px;margin:18px 0 4px;overflow:hidden}
+.sbar>div{min-width:2px}
+.sbar .g{background:repeating-linear-gradient(135deg,#FDE7E7 0 4px,#F6C4C4 4px 8px);box-shadow:inset 0 0 0 2px #C62828}
+.sheet .sut{font-size:15px;margin-top:12px}
+.sheet .sut th{text-align:right;font-size:13px;color:#5A6478;font-weight:700;padding:8px 0}
+.sheet .sut th:first-child{text-align:left}
+.sheet .sut td{padding:9px 0;border-bottom:0;border-top:1px solid #E3E7EE;font-variant-numeric:tabular-nums;text-align:right;font-weight:500}
+.sheet .sut td:first-child{text-align:left}
+.sheet .sut td:last-child{font-weight:500}
+.sheet .sw{display:inline-block;width:10px;height:10px;margin-right:8px;vertical-align:0}
+.sheet .man{font-size:11.5px;font-weight:700;color:#8A5A00;background:#FCEFD3;border-radius:4px;padding:1px 6px;margin-left:6px}
+.sheet .sut tr.tot td{border-top:2px solid #0E1A2B;font-weight:700}
+.sheet .sut tr.gapr td{border-top:0;color:#C62828;font-weight:700;padding-top:6px}
+.sheet .sut tr.okr td{border-top:0;color:#0E7C66;font-weight:700;padding-top:6px}
+.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;padding-top:14px;border-top:1px solid #E3E7EE}
+.sh-m{font-family:Fraunces,serif;font-weight:700;font-size:24px;margin-top:2px!important}
+.sh-m.bad{color:#C62828}.sh-m.ok{color:#0E7C66}
+.wnote{font-size:14px;color:#3E4859;margin-top:10px!important;line-height:1.5}
+.sheet .rowbtns{margin:18px 0 0;gap:10px}
+.pbtn{font:700 15px 'Instrument Sans',sans-serif;padding:12px 16px;border-radius:10px;border:0;background:#0E1A2B;color:#fff;cursor:pointer}
+.sbtn{font:600 15px 'Instrument Sans',sans-serif;padding:12px 16px;border-radius:10px;border:1px solid #9AA6BA;background:#fff;color:#0E1A2B;cursor:pointer}
+.pbtn:focus-visible,.sbtn:focus-visible{outline:3px solid #E5A11A;outline-offset:2px}
+.prep{margin-top:16px!important;font-size:12px;line-height:1.5;color:#5A6478}
+#out .bigcard{background:#fff;border:0;border-radius:10px;box-shadow:0 1px 0 #C9D0DB;margin:16px 0 0;padding:22px 26px}
+.cardh{font-family:Fraunces,serif;font-weight:700;font-size:21px;margin:0 0 10px}
+.cardsub{font-size:14px;color:#3E4859;margin:-4px 0 12px}
+.flag{color:#0E1A2B}
+.f-ok{background:#EAF6F2;border-color:#A8D9CB}.f-warn{background:#FDF4E1;border-color:#EBCB86}.f-bad{background:#FDECEC;border-color:#EBA5A5}
+.step{background:#F6F8FB;border-color:#E3E7EE}.step small{color:#5A6478}
+.seq:before{background:linear-gradient(#E5A11A,#2D5BD7)}.step:before{background:#E5A11A}
+.play{background:#fff;border:1px solid #E3E7EE;border-left:4px solid var(--sc,#9AA6BA);border-radius:10px}
+.play ul{color:#3E4859}
+.apply{margin-top:10px;padding-top:10px;border-top:1px dashed #D5DBE5}
+.apply .aph{font-size:13px;font-weight:700;color:#5A6478;margin:0 0 4px}
+.apply ul{margin:0;padding-left:20px}
+.apply a{color:#1D3F8F;font-weight:600}
+.apply .apn{font-size:13.5px;color:#3E4859;margin:0}
+.lockli{display:block;width:100%;text-align:left;margin-top:10px;background:#FDF4E1;border:1px solid #EBCB86;border-radius:10px;padding:11px 14px;font:700 14px 'Instrument Sans',sans-serif;color:#6B4A00;cursor:pointer}
+#out .locknote{margin-top:16px;background:#0E1A2B;border:0;color:#C7CFDC;border-radius:10px}
+#out .locknote b{color:#F2C46A}
+.lockbtn{background:#E5A11A;color:#0E1A2B}
+#out .cta-neso{background:#fff;border:1px solid #D5DBE5}
+#out .cta-neso a{background:#0E1A2B;color:#fff}
+#out .disc{border-top-color:#D5DBE5}
+.askc{max-width:1216px;margin:26px auto;box-sizing:border-box;border-color:#D5DBE5}
+.askc-btn{color:#0E1A2B}
+#mcard{background:#fff;color:#0E1A2B;border-color:#D5DBE5}
+#mcard .tin{background:#fff;color:#0E1A2B;border-color:#9AA6BA}
+#toast{background:#0E1A2B;color:#fff;border:0}
+#tourCard{background:#fff;color:#0E1A2B}#tourCard .tbtns button{background:#fff;color:#3E4859;border-color:#9AA6BA}
+footer{color:#5A6478}
+@media(max-width:900px){
+  #app{grid-template-columns:minmax(0,1fr);padding:14px 12px 90px;gap:16px}
+  #inputs{order:0;position:static;max-height:none;padding:16px;border-radius:14px}
+  #out{order:1}
+  #miniSum{display:flex;justify-content:space-between;align-items:baseline;gap:10px;background:#fff;color:#0E1A2B;border-radius:12px;padding:12px 14px;margin:-2px 0 14px}
+  .ms-g{font-family:Fraunces,serif;font-weight:700;font-size:22px}.ms-g.bad{color:#C62828}.ms-g.ok{color:#0E7C66}
+  .ms-s{font-size:13px;color:#3E4859;text-align:right}
+  #runBtn{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:45;width:auto;margin:0;border-radius:12px;background:#0E1A2B;color:#fff;font-size:16px;padding:14px;box-shadow:0 10px 26px rgba(14,26,43,.35)}
+  .sheet{padding:22px 18px}
+  .sh-name{font-size:26px}.sh-big{font-size:22px}.sh-tdc{text-align:left}
+  .mets{gap:10px}.sh-m{font-size:20px}
+  .sheet .sut{font-size:14px}
+  #out .bigcard{padding:18px 16px}
+}
+@media(max-width:380px){.tiles{gap:8px}.tile{padding:10px}}
+@media(max-width:900px){#scrollTop{display:none!important}#toTop{bottom:84px}}
+@media(max-width:520px){header{padding:0 12px;gap:8px}header .pill.pro{font-size:13px;padding:8px 10px;white-space:nowrap}#tourBtn{padding:6px 9px}}
+@media print{
+  body{background:#fff}header,#inputs,#runBtn,.askc,.ytw,.nqa,details.ux-fold,footer,#out .bigcard,#out .locknote,#out .cta-neso,.rowbtns,#out .disc{display:none!important}
+  #app{display:block;padding:0}.sheet{box-shadow:none;padding:0}
+  .sbar>div,.sheet .sw{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CapStack", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "url": "https://capstack.nesohq.com/", "description": "Model senior debt, LIHTC and historic credits, grants, soft loans, deferred fee and equity in one stack — gap, blended cost, conflicts, and the order to secure each source. Free; the Tools Pro pass (all eight NESO tools) adds the playbooks and print.", "browserRequirements": "Runs in any modern browser. No account required.", "publisher": {"@type": "Organization", "name": "NESO", "url": "https://nesohq.com/", "telephone": "+1-901-295-0322"}, "offers": [{"@type": "Offer", "name": "CapStack (free)", "price": "0", "priceCurrency": "USD", "description": "The complete analysis with your own numbers, in the browser, with no account."}, {"@type": "Offer", "name": "NESO Tools Pro pass", "price": "29", "priceCurrency": "USD", "url": "https://nesohq.gumroad.com/l/niyhs", "description": "Pro in all eight NESO tools, $29 a month; cancel any month."}], "isAccessibleForFree": true}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a capital stack?", "acceptedAnswer": {"@type": "Answer", "text": "The full set of sources funding a project, ordered by repayment priority: senior debt first, then any subordinate or soft debt, then tax credit equity and grants, then sponsor equity last. The order matters because it determines who is repaid in a downside and what each source will therefore charge."}}, {"@type": "Question", "name": "How do I close a financing gap on a project?", "acceptedAnswer": {"@type": "Answer", "text": "Four levers, roughly in order of how often they work: reduce scope or cost, add subordinate or soft sources such as grants and gap loans, defer part of the developer fee, or bring in more equity at a lower return. Most real closings use three of the four rather than one heroic source."}}, {"@type": "Question", "name": "Can low-income housing and historic tax credits be combined on one deal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it is common on adaptive-reuse projects — but the two interact rather than simply adding. Historic credits affect the depreciable basis that the housing credit is calculated from, the investor appetite differs, and the compliance periods run separately. Twinned deals need counsel and an accountant engaged early, not at closing."}}, {"@type": "Question", "name": "What order should I secure financing sources in?", "acceptedAnswer": {"@type": "Answer", "text": "Start with whichever source constrains the others. Competitive allocations such as housing credits or state gap funds have fixed deadlines and set the schedule; senior debt sizing follows from the resulting income; sponsor equity fills last because it is the only source you control. Sequencing by ease rather than by constraint is what causes re-underwriting."}}]}</script>
@@ -213,9 +348,9 @@ body{background:#fff;color:#000}.bigcard,.play,.step{border-color:#ccc;backgroun
 <body>
 <header>
   <div id="logo"><svg width="26" height="26" viewBox="0 0 32 32"><rect x="7" y="21" width="18" height="5" rx="2" fill="#38bdf8"/><rect x="9" y="14" width="14" height="5" rx="2" fill="#eab308"/><rect x="11" y="7" width="10" height="5" rx="2" fill="#34d399"/></svg><span class="lgwrap"><span>Cap<b>Stack</b></span><span class="byneso"><a href="https://nesohq.com/" target="_blank" rel="noopener">by NESO</a></span></span></div>
-  <div class="hsp"></div>
+  <span class="hsub">The sources and uses exhibit your lender asks for, in minutes.</span><div class="hsp"></div>
   <button class="pill" id="tourBtn" title="Replay the 60-second tour">&#127891; Tour</button>
-  <button class="pill pro" id="proBtn">Go Pro</button>
+  <button class="pill pro" id="proBtn">Pro · $19 a month</button>
 </header>
 
 <div class="tagline">
@@ -233,25 +368,25 @@ body{background:#fff;color:#000}.bigcard,.play,.step{border-color:#ccc;backgroun
 
 <div class="probar" id="probar"><div class="probarin"><span class="pv">&#11088; Pro</span><span class="pb">Full 36-month capital-stack timeline &middot; source-by-source sensitivity &middot; printable exhibit</span><button onclick="openPro()">See what Pro adds &rarr;</button></div></div>
 <div id="app">
-  <div id="inputs">
-    <button class="exbtn" id="exBtn">&#9654; Load an example deal &mdash; see a finished stack first</button>
-    <div class="exbanner" id="exBanner"><b>Mill Street Lofts</b> &mdash; a 64-unit 4% LIHTC rehab: $14.2M cost, bonds + credits + a city grant. Edit anything; the stack updates live. Your own numbers replace it the moment you type.</div>
-    <label class="lbl">Total development cost (TDC, $) <span class="tip" tabindex="0">?<span class="tipbox">Every dollar it takes to build the deal — land, hard costs, soft costs, and reserves. This is the height your stack has to reach.</span></span></label>
-    <input class="tin" id="tdcIn" type="number" value="12000000" step="100000" min="0">
-    <label class="lbl">Stabilized NOI (optional — sizes the senior loan, $/yr) <span class="tip" tabindex="0">?<span class="tipbox">Net operating income: annual rent minus operating expenses. It sets how much senior debt the deal can safely carry.</span></span></label>
-    <input class="tin" id="noiIn" type="number" value="780000" step="10000" min="0">
-
-    <label class="lbl">Deal profile</label>
+  <div id="inputs" aria-label="Layer the sources">
+    <div id="miniSum" aria-live="polite"></div>
+    <h2 class="lh">Layer the sources</h2>
+    <p class="lsub">Tap a source to add it; change any amount. The exhibit updates as you go.</p>
+    <div class="dealgrid">
+      <label class="dl wide">Deal name<input class="tin" id="nameIn" type="text" maxlength="60" placeholder="Your deal"></label>
+      <label class="dl"><span>Total cost <span class="tip" tabindex="0">?<span class="tipbox">Every dollar it takes to build the deal: land, hard costs, soft costs and reserves. This is the height your stack has to reach.</span></span></span><input class="tin" id="tdcIn" type="number" inputmode="numeric" value="12000000" step="100000" min="0"></label>
+      <label class="dl"><span>NOI a year <span class="tip" tabindex="0">?<span class="tipbox">Net operating income: annual rent minus operating expenses. It sets how much senior debt the deal can safely carry.</span></span></span><input class="tin" id="noiIn" type="number" inputmode="numeric" value="780000" step="10000" min="0"></label>
+    </div>
+    <label class="lbl">Deal type</label>
     <div class="segrow" id="profRow"></div>
     <div class="mini" id="profNote"></div>
-
-    <label class="lbl">Capital sources (tap to layer in · override any amount)</label>
-    <div id="srcList"></div>
-
-    <details class="asm"><summary>⚙ Assumptions (editable)</summary><div id="asmBox"></div></details>
-
-    <button id="runBtn">Stack it →</button>
-    <p class="mini">Planning math with editable assumptions — not underwriting, and never tax, legal, or investment advice. Credit pricing and program rules vary by market and year.</p>
+    <div id="srcList" class="tiles"></div>
+    <div id="fixFirst"></div>
+    <details class="asm"><summary>Assumptions you can change</summary><div id="asmBox"></div></details>
+    <button class="exbtn" id="exBtn">Load an example deal and see a finished stack</button>
+    <div class="exbanner" id="exBanner"><b>Mill Street Lofts</b>: a 64-unit 4% LIHTC rehab, $14.2M cost, bonds, credits and a city grant. Edit anything; your own numbers replace it the moment you type.</div>
+    <button id="runBtn">See the exhibit</button>
+    <p class="mini">Planning math with editable assumptions, not underwriting, and never tax, legal or investment advice. Credit pricing and program rules vary by market and year.</p>
   </div>
 
   <div id="out"><div id="scenRow"></div><div id="results"></div></div>
@@ -363,7 +498,7 @@ var ASK_PAY_URL = "https://nesohq.gumroad.com/l/gugtzc";
 </dl>
 <p class="nqa-foot">CapStack is free to run in your browser with no account, and it installs — see below to put it on your phone or desktop.  Pro is $19 a month on its own, or comes with the Tools Pro pass for all eight NESO tools (nesohq.com/tools-pro): it adds the printable exhibit, editing and depth, and you can cancel any month. Built by <a href="https://nesohq.com/">NESO</a>, an advisory and tools practice for business and real estate. Questions: <a href="https://neso-queue.nesoai-us.workers.dev/form/intake?source=tool-capstack">send them here</a>.</p>
 </section>
-<footer><span class="np">CapStack · v1.22 &middot; <a href="https://neso-queue.nesoai-us.workers.dev/form/feedback?source=capstack" target="_blank" rel="noopener">Feedback</a> · © 2026 NESO — all rights reserved · </span>Educational planning estimates only. Confirm every source with your lender, syndicator, CPA, and counsel.</footer>
+<footer><span class="np">CapStack · v2.0 &middot; <a href="https://neso-queue.nesoai-us.workers.dev/form/feedback?source=capstack" target="_blank" rel="noopener">Feedback</a> · © 2026 NESO — all rights reserved · </span>Educational planning estimates only. Confirm every source with your lender, syndicator, CPA, and counsel.</footer>
 <div id="modal"><div id="mcard"><button class="closex" id="mClose">×</button><h2 id="mTitle"></h2><div id="mBody"></div></div></div>
 <div id="toast"></div>
 <div id="tourCard" role="dialog" aria-label="Guided tour">
@@ -390,31 +525,31 @@ const PROFILES=[
  ['mix','🌆 Commercial / mixed',['senior','equity','grant','gap'],'Flexible stack; public gap tools where the deal earns them.',0]
 ];
 const SRC={
- senior:{e:'🏦',n:'Senior debt',c:'#38bdf8',cost:a=>A.rate/100,
+ senior:{e:'🏦',n:'Senior debt',c:'#2D5BD7',t:'#4C7DF0',sn:"Senior debt",tip:null,apply:[["HUD Section 221(d)(4): new construction or substantial rehab, through a HUD-approved lender", "https://hud.gov/program_offices/housing/mfh/progdesc/rentcoophsg221d3n4"], ["Find a CDFI lender that serves your site's ZIP code", "https://www.minneapolisfed.org/about-us/community-development-and-engagement/find-a-cdfi"]],cost:a=>A.rate/100,
   why:'Sized by the lesser of the LTC cap and what NOI can carry at the DSCR.',
   play:['Get term sheets from 3 lender types — bank, agency, debt fund — the spread between them is real money.','Size to the DSCR at a stressed rate (+50 bps), not today\u2019s quote, so a rate move doesn\u2019t reopen the stack.','Negotiate an earn-out or resize at stabilization instead of borrowing less on day one.']},
- lihtc:{e:'🧩',n:'LIHTC equity',c:'#34d399',cost:a=>0,
+ lihtc:{e:'🧩',n:'LIHTC equity',c:'#0E9F87',t:'#21B597',sn:"LIHTC equity",tip:"Basis \u00d7 credit rate \u00d7 10 years \u00d7 price",apply:[["Your state's housing credit agency: its QAP and application (HUD's list of allocating agencies)", "https://lihtc.huduser.gov/agency_list.htm"]],cost:a=>0,
   why:'Eligible basis × credit rate × 10 years × investor price per credit.',
   play:['Talk to two syndicators AND one direct investor — pricing spreads of 3–6¢ per credit are common.','Confirm your basis boost eligibility (QCT/DDA or state discretion) before you model — it\u2019s a 30% swing.','Lock the adjusters: who eats it if credits deliver late or basis comes in low?']},
- htc:{e:'🏛',n:'Historic tax credit equity',c:'#a78bfa',cost:a=>0,
+ htc:{e:'🏛',n:'Historic tax credit equity',c:'#8A5A2B',t:'#D4A373',sn:"Historic credits",tip:"For a certified rehab",apply:[["NPS Historic Preservation Certification Application, Parts 1, 2 and 3", "https://www.nps.gov/subjects/taxincentives/historic-preservation-certification-application.htm"], ["How the application moves: your SHPO reviews first, then the NPS", "https://home.nps.gov/subjects/taxincentives/application-process.htm"], ["Find your State Historic Preservation Office", "https://www.nps.gov/subjects/taxincentives/shpos.htm"]],cost:a=>0,
   why:'20% of qualified rehabilitation expenditures × investor price.',
   play:['Get Part 1/Part 2 approvals moving before closing — SHPO comments can redesign your scope.','If pairing with LIHTC, model the basis reduction from the HTC — they interact.','State HTCs stack on federal in 35+ states; check yours before writing the pro forma.']},
- grant:{e:'🎁',n:'Grants',c:'#eab308',cost:a=>0,
+ grant:{e:'🎁',n:'Grants',c:'#A87A08',t:'#E5C14A',sn:"Grants",tip:"Free money, with strings",apply:[["FHLBank Affordable Housing Program: a member bank applies with you", "https://fhlbanks.com/housing-mission/"], ["Search federal grants on Grants.gov", "https://www.grants.gov/"]],cost:a=>0,
   why:'Public or philanthropic funds — enter your target amount.',
   play:['Match grant purposes to line items now; commingled uses cause clawback headaches later.','Letters of intent from grantors count as commitments for other funders — collect them early.','Budget the compliance/reporting labor; a grant with heavy reporting is not free money.']},
- soft:{e:'🤝',n:'Soft loan (HOME/CDBG-type)',c:'#fb923c',cost:a=>0.01,
+ soft:{e:'🤝',n:'Soft loan (HOME/CDBG-type)',c:'#7A55E6',t:'#9B7BFF',sn:"Soft loan",tip:"HOME or CDBG-type, often 0 to 2%",apply:[["Find your HOME and CDBG grantee: the city, county or state that lends it", "https://www.hudexchange.info/grantees/"], ["National Housing Trust Fund: run by each state", "https://hud.gov/program_offices/comm_planning/htf"]],cost:a=>0.01,
   why:'Subordinate public loans, often 0–2%, cash-flow contingent.',
   play:['Ask for cash-flow-contingent payments and a long maturity — soft should mean soft.','Layering rules: HOME + LIHTC have per-unit subsidy limits; check them before sizing.','Get the subordination and standstill terms agreed early — your senior lender will insist.']},
- deffee:{e:'⏳',n:'Deferred developer fee',c:'#f472b6',cost:a=>0,
+ deffee:{e:'⏳',n:'Deferred developer fee',c:'#D9467F',t:'#F06A9B',sn:"Deferred fee",tip:"The cheapest gap filler you have",apply:[],cost:a=>0,
   why:'Part of your own fee left in the deal — cheapest gap filler you have.',
   play:['LIHTC deals must reasonably project repayment within 15 years — model it or lose basis.','Defer against cash flow AFTER debt service and reserves, not before.','Your fee is collateral of last resort — don\u2019t promise the same dollars to two gaps.']},
- equity:{e:'💼',n:'Sponsor / LP equity',c:'#e879f9',cost:a=>0.18,
+ equity:{e:'💼',n:'Sponsor / LP equity',c:'#5A6478',t:'#AEB8C8',sn:"Sponsor equity",tip:"Your own cash in the deal",apply:[],cost:a=>0.18,
   why:'The most expensive dollars in the stack — minimize last.',
   play:['Every other source you add is equity you don\u2019t have to raise — order matters.','Preferred return + promote structure beats straight splits for aligning a small LP base.','Show LPs the whole stack; sophisticated money prices the gap you HAVEN\u2019T closed.']},
- mezz:{e:'🪜',n:'Mezzanine / gap loan',c:'#fb7185',cost:a=>0.12,
+ mezz:{e:'🪜',n:'Mezzanine / gap loan',c:'#0E7490',t:'#38BDF8',sn:"Mezzanine",tip:"Expensive bridge, use sparingly",apply:[["Find a CDFI that makes gap and bridge loans", "https://www.minneapolisfed.org/about-us/community-development-and-engagement/find-a-cdfi"]],cost:a=>0.12,
   why:'Expensive bridge between senior and equity — use sparingly.',
   play:['Get the intercreditor agreement negotiated early; senior lenders veto late mezz.','Compare mezz vs. pref equity — similar cost, very different control rights.','Size it to what stabilization can retire, not what closing needs.']},
- gap:{e:'🧱',n:'Public gap financing',c:'#22d3ee',cost:a=>0.005,
+ gap:{e:'🧱',n:'Public gap financing',c:'#E58A1F',t:'#F39A3A',sn:"Public gap",tip:"TIF, trust funds, land write-downs",apply:[["Find your city, county or state housing grantee (HUD Exchange)", "https://www.hudexchange.info/grantees/"]],cost:a=>0.005,
   why:'TIF, housing trust funds, land write-downs, fee waivers — enter your target.',
   play:['Ask the city what THEY want scored — gap awards follow local priorities, not need.','Land write-downs and fee waivers are gap money that never shows in a check — count them.','One public commitment unlocks others; sequence the easiest yes first.']}
 };
@@ -446,6 +581,7 @@ const fm=n=>'$'+Math.round(n).toLocaleString('en-US');
 const pc=n=>(n*100).toFixed(1)+'%';
 
 let sel={prof:'l9',on:new Set(PROFILES[0][2]),ovr:{}};
+let dealName='';
 const A={rate:6.75,amort:30,dscr:1.20,ltc:65,cprice:0.87,basis:80,hprice:0.90,qre:75,fee:12,defer:60};
 
 /* ============ INPUT UI ============ */
@@ -457,32 +593,33 @@ $('profRow').querySelectorAll('.seg').forEach(b=>b.onclick=()=>{
   profNote(); renderSrc(); run();
 });
 function profNote(){$('profNote').textContent=PROFILES.find(p=>p[0]===sel.prof)[3];}
+function tipOf(k){return k==='senior'?'Sized by NOI at a '+(+A.dscr).toFixed(2)+' DSCR':SRC[k].tip;}
 function renderSrc(){
   $('srcList').innerHTML=Object.keys(SRC).map(k=>{const s=SRC[k];const on=sel.on.has(k);
-    return `<div class="src ${on?'on':''}" data-k="${k}" style="--sc:${s.c}">
-      <div class="top"><span class="se">${s.e}</span><span class="st">${s.n}</span><span class="tick">✓</span></div>
-      <div class="amt"><span class="auto" id="auto-${k}"></span><input type="number" placeholder="override $" id="ovr-${k}" value="${sel.ovr[k]??''}"></div>
-      <div class="why">${s.why}</div></div>`;}).join('');
-  $('srcList').querySelectorAll('.src').forEach(el=>{
-    el.querySelector('.top').onclick=()=>{const k=el.dataset.k;
-      sel.on.has(k)?sel.on.delete(k):sel.on.add(k);
-      el.classList.toggle('on'); run();};
+    return `<div class="tile ${on?'on':''}" data-k="${k}" role="button" tabindex="0" aria-pressed="${on}" style="--sc:${s.t}">
+      <span class="tn">${s.sn}</span><span class="ta" id="amt-${k}">${on?'':'+ Add'}</span><span class="th">${tipOf(k)}</span>
+      ${on?`<input class="tov" type="number" inputmode="numeric" aria-label="Set the ${s.sn} amount" placeholder="Set amount" id="ovr-${k}" value="${sel.ovr[k]??''}">`:''}</div>`;}).join('');
+  $('srcList').querySelectorAll('.tile').forEach(el=>{
+    const k=el.dataset.k;
+    const tog=()=>{sel.on.has(k)?sel.on.delete(k):sel.on.add(k);renderSrc();run();const n=$('srcList').querySelector(`[data-k="${k}"]`);if(n)n.focus();};
+    el.onclick=e=>{if(e.target.tagName!=='INPUT')tog();};
+    el.onkeydown=e=>{if(e.target.tagName==='INPUT')return;if(e.key==='Enter'||e.key===' '){e.preventDefault();tog();}};
     const inp=el.querySelector('input');
-    inp.onclick=e=>e.stopPropagation();
-    inp.oninput=()=>{const v=parseFloat(inp.value);const k=el.dataset.k;
-      if(isNaN(v))delete sel.ovr[k]; else sel.ovr[k]=v; run();};
+    if(inp){inp.onclick=e=>e.stopPropagation();
+      inp.oninput=()=>{const v=parseFloat(inp.value);if(isNaN(v))delete sel.ovr[k];else sel.ovr[k]=v;run();};}
   });
 }
 const ASM=[['rate','Senior rate %'],['amort','Amortization (yrs)'],['dscr','Min DSCR'],['ltc','LTC cap %'],['cprice','LIHTC price $/credit'],['basis','Eligible basis % of TDC'],['hprice','HTC price $/credit'],['qre','QRE % of TDC'],['fee','Developer fee % of TDC'],['defer','Fee deferrable %']];
 $('asmBox').innerHTML=ASM.map(a=>`<div class="asmrow">${a[1]}<input type="number" step="0.05" id="a-${a[0]}" value="${A[a[0]]}"></div>`).join('');
-ASM.forEach(a=>$('a-'+a[0]).oninput=()=>{const v=parseFloat($('a-'+a[0]).value);if(!isNaN(v)){A[a[0]]=v;run();}});
+ASM.forEach(a=>$('a-'+a[0]).oninput=()=>{const v=parseFloat($('a-'+a[0]).value);if(!isNaN(v)){A[a[0]]=v;if(a[0]==='dscr'){const t=$('srcList').querySelector('[data-k="senior"] .th');if(t)t.textContent=tipOf('senior');}run();}});
 ['tdcIn','noiIn'].forEach(id=>$(id).oninput=()=>run());
-$('runBtn').onclick=()=>{run();const r=$('results');if(r&&r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'start'});};
+$('nameIn').oninput=()=>{dealName=$('nameIn').value.trim();run();};
+$('runBtn').onclick=()=>{run();const r=$('out');if(r&&r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'start'});};
 
 /* ============ EXAMPLE DEAL ============ */
-const EXAMPLE={tdc:14200000,noi:665000,prof:'l4',ovr:{grant:750000,gap:500000}};
+const EXAMPLE={name:'Mill Street Lofts',tdc:14200000,noi:665000,prof:'l4',ovr:{grant:750000,gap:500000}};
 function loadExample(){
-  $('tdcIn').value=EXAMPLE.tdc; $('noiIn').value=EXAMPLE.noi;
+  $('tdcIn').value=EXAMPLE.tdc; $('noiIn').value=EXAMPLE.noi; $('nameIn').value=dealName=EXAMPLE.name;
   sel.prof=EXAMPLE.prof;
   $('profRow').querySelectorAll('.seg').forEach(x=>x.classList.toggle('on',x.dataset.v===EXAMPLE.prof));
   sel.on=new Set(PROFILES.find(p=>p[0]===sel.prof)[2]);
@@ -558,7 +695,7 @@ function flags(R){
   if(sen&&R.noi){
     const ds=sen.amt*mconst(A.rate,A.amort);
     const dscr=ds>0?R.noi/ds:99;
-    out.push([dscr>=A.dscr?'ok':'bad',`DSCR at this senior size: <b>${dscr.toFixed(2)}</b> (min ${A.dscr}). ${dscr>=A.dscr?'Debt service covers.':'NOI cannot carry this loan — shrink senior or grow NOI.'}`]);
+    const dok=dscr+0.005>=A.dscr;out.push([dok?'ok':'bad',`DSCR at this senior size: <b>${dscr.toFixed(2)}</b> (min ${A.dscr}). ${dok?'Debt service covers.':'NOI can\u2019t carry this senior loan. Shrink the senior layer or grow NOI.'}`]);
     out.push([sen.amt<=R.tdc*A.ltc/100+1?'ok':'warn',`Senior is ${pc(sen.amt/R.tdc)} of TDC (LTC cap ${A.ltc}%).`]);
   }
   if(sel.prof==='l4'&&sen)out.push([sen.amt>=R.tdc*0.5?'ok':'warn',`<b>50% test:</b> 4% deals need tax-exempt bonds ≥ 50% of aggregate basis. Your senior/bond layer is ${pc(sen.amt/R.tdc)} of TDC — ${sen.amt>=R.tdc*0.5?'likely clears':'likely fails'}; confirm against actual aggregate basis with bond counsel.`]);
@@ -600,6 +737,7 @@ function openPro(msg){
   openModal('CapStack Pro',`<p>${msg||(TOOL_LIVE?'CapStack Pro is $19 a month on its own, or part of the Tools Pro pass for all eight NESO tools. It adds:':'The Tools Pro pass unlocks Pro in all eight NESO tools. Here it adds:')}</p>
    <ul style="color:var(--dim);font-size:13.5px;line-height:1.9;padding-left:18px;margin:8px 0 14px">
      <li>Every playbook tactic for every source</li>
+     <li>Where to apply: the official page to start each application (historic tax credits, housing credits, HOME and CDBG, FHLBank AHP and more)</li>
      <li>Printable lender-ready sources &amp; uses exhibit</li>
      <li>Unlimited pinned scenarios</li></ul>
    ${TOOL_LIVE?`<a class="lockbtn" href="${TOOL_BUY}" target="_blank" rel="noopener">Get CapStack Pro &mdash; $19 a month &rarr;</a><br>`:""}<a class="lockbtn" href="${BUY_URL}" target="_blank" rel="noopener">${TOOL_LIVE?"Or get all eight tools":"Get the Tools Pro pass"} &mdash; ${PASS_PRICE} &rarr;</a><div style="font-size:12.5px;margin-top:8px"><a href="https://nesohq.com/tools-pro?source=capstack" target="_blank" rel="noopener" style="color:inherit">Compare the options</a></div>
@@ -608,7 +746,7 @@ function openPro(msg){
      <button class="lockbtn" id="applyCode" style="background:var(--green);color:#04211a;margin:0">Apply</button></div><div style="font-size:12px;color:var(--dim);line-height:1.55;margin-top:12px">After checkout, paste the license key from your Gumroad receipt here. Pro stays on while your pass or membership is active, and you can cancel any month. A one-time code you bought before still works here.</div>`);
   $('applyCode').onclick=async()=>{const b=$('applyCode');b.disabled=true;b.textContent='\u2026';const r=await redeemCode($('codeIn').value);b.disabled=false;b.textContent='Apply';if(r.ok){S.pro=true;save();proUI();$('modal').classList.remove('on');toast('\ud83c\udf89 Pro unlocked');run();}else toast(r.msg);};
 }
-function proUI(){const _pb=document.getElementById("probar");if(_pb)_pb.style.display=S.pro?"none":"";$('proBtn').textContent=S.pro?'✓ Pro':'Go Pro';$('proBtn').className='pill '+(S.pro?'prodone':'pro');}
+function proUI(){const _pb=document.getElementById("probar");if(_pb)_pb.style.display=S.pro?"none":"";$('proBtn').textContent=S.pro?'✓ Pro':'Pro · $19 a month';$('proBtn').className='pill '+(S.pro?'prodone':'pro');}
 $('proBtn').onclick=()=>S.pro?toast('Pro is active on this device ✓'):openPro();
 
 /* ============ SCENARIOS ============ */
@@ -627,39 +765,51 @@ function renderScens(){
 /* ============ RENDER ============ */
 function run(){
   const R=compute();
-  if(!R.rows.length||!R.tdc){$('results').innerHTML='<div class="bigcard" style="text-align:center;color:var(--dim)">Enter a TDC and tap at least one capital source.</div>';return;}
+  R.rows.sort((a,b)=>Object.keys(SRC).indexOf(a.k)-Object.keys(SRC).indexOf(b.k));
+  Object.keys(SRC).forEach(k=>{const el=$('amt-'+k);if(!el)return;const r=R.rows.find(x=>x.k===k);el.textContent=r?fm(r.amt):'+ Add';});
+  const F0=R.rows.length&&R.tdc?flags(R):[];
+  const bad=F0.find(f=>f[0]==='bad');
+  $('fixFirst').innerHTML=bad?`<div class="fixfirst"><b>Fix first:</b> ${bad[1].replace(/<[^>]+>/g,'')}</div>`:'';
+  const gapTxt=R.gap>1000?fm(R.gap)+' gap':(R.gap<-1000?'Over-sourced by '+fm(-R.gap):'Gap closed');
+  $('miniSum').innerHTML=R.tdc?`<span class="ms-g ${R.gap>1000?'bad':'ok'}">${gapTxt}</span><span class="ms-s">${fm(R.total)} of ${fm(R.tdc)}</span>`:'';
+  if(!R.rows.length||!R.tdc){$('results').innerHTML='<div class="sheet empty">Enter a total cost and tap at least one source.</div>';return;}
   const gapPct=R.tdc?Math.max(0,R.gap)/R.tdc:0;
-  let h=`<div class="bigcard">
-    <div class="gapbig" style="color:${R.gap>1000?'var(--bad)':'var(--green)'}">${R.gap>1000?fm(R.gap)+' gap':'✓ Gap closed'}</div>
-    <div class="gapsub">${fm(R.total)} sourced of ${fm(R.tdc)} TDC${R.gap>1000?` · <b style="color:var(--bad)">${fm(R.gap)} still to raise</b>`:` · <b style="color:var(--green)">fully funded</b>`}</div>
-    <div class="stackbar">${R.rows.filter(r=>r.amt>0).map(r=>`<div class="segm" style="background:${r.src.c};width:${(r.amt/R.tdc*100)}%" title="${r.src.n} ${fm(r.amt)}"></div>`).join('')}${R.gap>0?`<div class="segm gap" style="width:${gapPct*100}%"></div>`:''}</div>
-    <div class="legend">${R.rows.filter(r=>r.amt>0).map(r=>`<span class="li"><span class="sw" style="background:${r.src.c}"></span>${r.src.n} · ${pc(r.amt/R.tdc)}</span>`).join('')}${R.gap>1000?`<span class="li"><span class="sw" style="background:var(--bad)"></span>GAP · ${pc(gapPct)}</span>`:''}</div>
-  </div>`;
-
-  // blended cost of capital — plain-English scoreboard (the "aha")
+  const prof=PROFILES.find(p=>p[0]===sel.prof);
+  const sen=R.rows.find(r=>r.k==='senior');
+  const ds=sen?sen.amt*mconst(A.rate,A.amort):0;
+  const dscr=sen&&R.noi&&ds>0?R.noi/ds:null;
+  const senPct=sen?sen.amt/R.tdc:null;
   const senRate=A.rate/100;
   const cheapAmt=R.rows.filter(r=>r.amt>0 && r.src.cost(A)===0).reduce((a,r)=>a+r.amt,0);
   const below=R.wacc>0 && R.wacc<senRate;
-  const waccColor=R.wacc<=0?'var(--dim)':(below?'var(--green)':'var(--bad)');
-  const waccNote = R.wacc<=0
-      ? 'Add a senior loan or equity to see your blended rate.'
-      : (below
-        ? `Because you blended <b>${pc(senRate)}</b> senior debt with <b>${fm(cheapAmt)}</b> of 0%-cost grants &amp; credits, your real cost of money is <b class="score-good">${pc(R.wacc)}</b> \u2014 <b>cheaper than borrowing alone.</b>`
-        : `Expensive layers (equity / mezz) are pulling your cost of money to <b class="score-bad">${pc(R.wacc)}</b> \u2014 above your <b>${pc(senRate)}</b> loan rate. Swap them for grants, credits, or soft debt to bring it down.`);
-  h+=`<div class="bigcard scorecard"><div class="secl" style="margin-top:0">\ud83d\udcca Blended cost of capital <span class="tip" tabindex="0">?<span class="tipbox">The weighted-average rate across every dollar in the stack \u2014 debt, equity, and free money combined.</span></span></div>
-    <div class="score-hero"><div class="score-big" style="color:${waccColor}">${pc(R.wacc)}</div>
-    <div class="score-note">${waccNote}</div></div></div>`;
-
-  h+=`<div class="bigcard"><div class="secl">Sources &amp; uses</div><table class="sut">
-    ${R.rows.map(r=>`<tr><td>${r.src.e} ${r.src.n}${sel.ovr[r.k]!=null?' <span style="color:var(--gold);font-size:10px">MANUAL</span>':''}</td><td>${fm(r.amt)}</td></tr>`).join('')}
-    <tr><td><b>Total sources</b></td><td><b>${fm(R.total)}</b></td></tr>
-    <tr><td><b>Total development cost</b></td><td><b>${fm(R.tdc)}</b></td></tr>
-    <tr><td style="color:${R.gap>1000?'var(--bad)':'var(--green)'}"><b>${R.gap>=0?'Remaining gap':'Over-sourced'}</b></td><td style="color:${R.gap>1000?'var(--bad)':'var(--green)'}"><b>${fm(Math.abs(R.gap))}</b></td></tr></table></div>`;
+  const waccNote = R.wacc<=0 ? 'Add a senior loan or equity to see your blended rate.'
+      : (below ? `Blending ${pc(senRate)} senior debt with ${fm(cheapAmt)} of no-cost credits, grants and fee makes your money cheaper than borrowing alone.`
+               : `Equity or mezzanine is pulling your cost of money above your ${pc(senRate)} loan rate. Swap them for grants, credits or soft debt to bring it down.`);
+  let h=`<article class="sheet" aria-label="Your exhibit">
+    <div class="sh-top"><div><p class="sh-k">Sources and uses, updates as you layer</p><h2 class="sh-name">${(dealName||'Your deal').replace(/[<>&]/g,'')}</h2><p class="sh-sub">${prof[1].replace(/^\S+\s/,'')}</p></div>
+      <div class="sh-tdc"><p class="sh-k">Total development cost</p><p class="sh-big">${fm(R.tdc)}</p></div></div>
+    <div class="sbar" role="img" aria-label="Sources as a share of cost${R.gap>1000?', with a '+pc(gapPct)+' gap':''}">${R.rows.filter(r=>r.amt>0).map(r=>`<div style="background:${r.src.c};width:${Math.min(100,r.amt/R.tdc*100)}%" title="${r.src.n} ${fm(r.amt)}"></div>`).join('')}${R.gap>1000?`<div class="g" style="width:${gapPct*100}%"></div>`:''}</div>
+    <table class="sut"><thead><tr><th>Source</th><th>Amount</th><th>Share of cost</th></tr></thead><tbody>
+    ${R.rows.map(r=>`<tr><td><span class="sw" style="background:${r.src.c}"></span>${r.src.n}${sel.ovr[r.k]!=null?' <span class="man">set by you</span>':''}</td><td>${fm(r.amt)}</td><td>${pc(r.amt/R.tdc)}</td></tr>`).join('')}
+    <tr class="tot"><td>Total sources</td><td>${fm(R.total)}</td><td>${pc(R.total/R.tdc)}</td></tr>
+    <tr class="${R.gap>1000?'gapr':'okr'}"><td>${R.gap>1000?'Remaining gap':(R.gap<-1000?'Over-sourced':'Gap closed')}</td><td>${fm(Math.abs(R.gap))}</td><td>${pc(Math.abs(R.gap)/R.tdc)}</td></tr></tbody></table>
+    <div class="mets">
+      <div><p class="sh-k">Blended cost of capital</p><p class="sh-m ${R.wacc>0?(below?'ok':'bad'):''}">${pc(R.wacc)}</p></div>
+      <div><p class="sh-k">DSCR (minimum ${(+A.dscr).toFixed(2)})</p><p class="sh-m ${dscr==null?'':(dscr+0.005>=A.dscr?'':'bad')}">${dscr==null?'n/a':dscr.toFixed(2)}</p></div>
+      <div><p class="sh-k">Senior to cost (cap ${A.ltc}%)</p><p class="sh-m ${senPct!=null&&senPct>A.ltc/100+1e-6?'bad':''}">${senPct==null?'n/a':pc(senPct)}</p></div>
+    </div>
+    <p class="wnote">${waccNote}</p>
+    <div class="rowbtns">
+      <button class="pbtn" id="printBtn">Print the lender exhibit${S.pro?'':' (Pro)'}</button>
+      <button class="sbtn" id="shareBtn">Share</button>
+      <button class="sbtn" id="pinBtn">Pin this scenario</button></div>
+    <p class="prep">Prepared with CapStack by NESO. Planning math with editable assumptions, not underwriting, and never tax, legal or investment advice.</p>
+  </article>`;
 
   const F=flags(R);
-  if(F.length)h+=`<div class="bigcard"><div class="secl">Stack checks</div>${F.map(f=>`<div class="flag f-${f[0]}"><span>${f[0]==='ok'?'✅':f[0]==='warn'?'⚠️':'⛔'}</span><span>${f[1]}</span></div>`).join('')}</div>`;
+  if(F.length)h+=`<div class="bigcard"><h3 class="cardh">Stack checks</h3>${F.map(f=>`<div class="flag f-${f[0]}"><span>${f[0]==='ok'?'✅':f[0]==='warn'?'⚠️':'⛔'}</span><span>${f[1]}</span></div>`).join('')}</div>`;
 
-  h+=`<div class="bigcard"><div class="secl">Order of operations — securing the stack</div><div class="seq">
+  h+=`<div class="bigcard"><h3 class="cardh">The order to secure each source</h3><div class="seq">
     ${SEQ.map(s=>`<div class="step"><b>${s[0]}</b><small>${s[1]}</small><div style="color:var(--dim);font-size:12.5px;margin-top:4px">${s[2]}</div></div>`).join('')}</div></div>`;
 
   /* v1.16: one padlock, not one per source. A five-source stack produced five
@@ -668,14 +818,20 @@ function run(){
      the first tactic of each playbook — but it is counted once, at the bottom,
      as a single sentence. A lock should mark a door, not be wallpaper. */
   const hiddenTips=S.pro?0:R.rows.reduce((a,r)=>a+Math.max(0,r.src.play.length-1),0);
-  h+=`<div class="bigcard"><div class="secl">Source playbooks ${S.pro?'':'<span class="lock">· first tactic of each</span>'}</div>`;
+  const applyN=R.rows.reduce((a,r)=>a+(r.src.apply||[]).length,0);
+  h+=`<div class="bigcard"><h3 class="cardh">Source playbooks and where to apply</h3><p class="cardsub">${S.pro?'Every tactic, and the official page to start each application.':'Free shows the first tactic of each source. Pro adds every tactic and the official page to start each application.'}</p>`;
   R.rows.forEach(r=>{
-    const tips=r.src.play, show=S.pro?tips:tips.slice(0,1);
-    h+=`<div class="play"><h4>${r.src.e} ${r.src.n}</h4><ul>${show.map(t=>'<li>'+t+'</li>').join('')}</ul></div>`;});
-  if(hiddenTips)h+=`<div class="lockli" style="list-style:none;margin-top:10px" onclick="openPro()">&#128274; Pro shows every tactic &mdash; ${hiddenTips} more across your ${R.rows.length} sources</div>`;
+    const tips=r.src.play, show=S.pro?tips:tips.slice(0,1), ap=r.src.apply||[];
+    h+=`<div class="play" style="--sc:${r.src.c}"><h4>${r.src.n}</h4><ul>${show.map(t=>'<li>'+t+'</li>').join('')}</ul>`;
+    if(S.pro){
+      h+= ap.length?`<div class="apply"><p class="aph">Where to apply</p><ul>${ap.map(a=>`<li><a href="${a[1]}" target="_blank" rel="noopener">${a[0]}</a></li>`).join('')}</ul></div>`
+        : `<div class="apply"><p class="aph">Where to apply</p><p class="apn">${r.k==='deffee'?'Nothing to apply for: it is your own fee. Show the repayment from cash flow in your pro forma.':'Nothing to apply for: this is raised from you and your partners.'}</p></div>`;
+    }
+    h+=`</div>`;});
+  if(!S.pro&&(hiddenTips||applyN))h+=`<button class="lockli" onclick="openPro()">Pro shows ${hiddenTips} more tactics and ${applyN} links to start the applications for your ${R.rows.length} sources</button>`;
   h+=`</div>`;
 
-  if(!S.pro)h+=`<div class="locknote"><b>Close gaps faster.</b> Pro unlocks every playbook tactic, unlimited pinned scenarios, and a printable lender-ready sources &amp; uses exhibit — one small unlock, yours forever.<br>
+  if(!S.pro)h+=`<div class="locknote"><b>Close gaps faster.</b> Pro unlocks every playbook tactic, the links to start each application, unlimited pinned scenarios and the printable lender exhibit.<br>
     ${TOOL_LIVE?`<a class="lockbtn" href="${TOOL_BUY}" target="_blank" rel="noopener">Get CapStack Pro &mdash; $19 a month &rarr;</a><br>`:""}<a class="lockbtn" href="${BUY_URL}" target="_blank" rel="noopener">${TOOL_LIVE?"Or get all eight tools":"Get the Tools Pro pass"} &mdash; ${PASS_PRICE} &rarr;</a><div style="font-size:12.5px;margin-top:8px"><a href="https://nesohq.com/tools-pro?source=capstack" target="_blank" rel="noopener" style="color:inherit">Compare the options</a></div>
     <button class="lockbtn" style="background:var(--card);color:var(--dim);border:1px solid var(--line)" onclick="openPro()">I have a code</button></div>`;
 
