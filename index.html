@@ -254,8 +254,8 @@ header .pill.prodone{background:rgba(33,181,151,.18);color:#7EE0C8;border-color:
 .fixfirst b{color:#FF8A8A}
 #inputs details.asm{background:#1A2436;border-color:#3A4860}
 #inputs details.asm summary{color:#C7CFDC}
-#inputs .exbtn{margin:14px 0 0;border:1px dashed #E5A11A;background:transparent;color:#F2C46A;font-size:14px}
-#inputs .exbanner{margin:10px 0 0;background:rgba(33,181,151,.1);border-color:rgba(33,181,151,.45);color:#C7CFDC}
+#inputs .exbtn{margin:0 0 12px;border:1px dashed #E5A11A;background:transparent;color:#F2C46A;font-size:14px}
+#inputs .exbanner{margin:-2px 0 12px;background:rgba(33,181,151,.1);border-color:rgba(33,181,151,.45);color:#C7CFDC}
 #inputs .exbanner b{color:#7EE0C8}
 #runBtn{display:none}
 #miniSum{display:none}
@@ -372,6 +372,8 @@ footer{color:#5A6478}
     <div id="miniSum" aria-live="polite"></div>
     <h2 class="lh">Layer the sources</h2>
     <p class="lsub">Tap a source to add it; change any amount. The exhibit updates as you go.</p>
+    <button class="exbtn" id="exBtn">Load an example deal and see a finished stack</button>
+    <div class="exbanner" id="exBanner"><b>Mill Street Lofts</b>: a 64-unit 4% LIHTC rehab, $14.2M cost, bonds, credits and a city grant. Edit anything; your own numbers replace it the moment you type.</div>
     <div class="dealgrid">
       <label class="dl wide">Deal name<input class="tin" id="nameIn" type="text" maxlength="60" placeholder="Your deal"></label>
       <label class="dl"><span>Total cost <span class="tip" tabindex="0">?<span class="tipbox">Every dollar it takes to build the deal: land, hard costs, soft costs and reserves. This is the height your stack has to reach.</span></span></span><input class="tin" id="tdcIn" type="number" inputmode="numeric" value="12000000" step="100000" min="0"></label>
@@ -383,8 +385,6 @@ footer{color:#5A6478}
     <div id="srcList" class="tiles"></div>
     <div id="fixFirst"></div>
     <details class="asm"><summary>Assumptions you can change</summary><div id="asmBox"></div></details>
-    <button class="exbtn" id="exBtn">Load an example deal and see a finished stack</button>
-    <div class="exbanner" id="exBanner"><b>Mill Street Lofts</b>: a 64-unit 4% LIHTC rehab, $14.2M cost, bonds, credits and a city grant. Edit anything; your own numbers replace it the moment you type.</div>
     <button id="runBtn">See the exhibit</button>
     <p class="mini">Planning math with editable assumptions, not underwriting, and never tax, legal or investment advice. Credit pricing and program rules vary by market and year.</p>
   </div>
