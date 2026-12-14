@@ -226,37 +226,40 @@ header .pill.prodone{background:rgba(33,181,151,.18);color:#7EE0C8;border-color:
 .flow,details.ux-flow,#probar{display:none!important}
 #app{grid-template-columns:minmax(0,1fr) 440px;gap:24px;max-width:1280px;padding:28px 32px 20px;box-sizing:border-box}
 #out{order:1;padding:0;min-width:0}
-#inputs{order:2;background:#0F1623;color:#E8ECF3;border-radius:16px;border:0;padding:22px;position:sticky;top:78px;max-height:calc(100dvh - 94px);
-  --card:#1A2436;--panel:#1A2436;--line:#3A4860;--ink:#fff;--dim:#C7CFDC;--faint:#9AA6BA;--gold:#E5A11A;scrollbar-color:#3A4860 transparent}
-#inputs .lh{font-family:Fraunces,serif;font-weight:700;font-size:26px;color:#fff;margin:0}
-#inputs .lsub{margin:4px 0 14px;font-size:14px;color:#C7CFDC}
+#inputs{order:2;background:#fff;color:#0E1A2B;border-radius:16px;border:1px solid #D5DBE5;box-shadow:0 1px 0 #C9D0DB,0 18px 40px rgba(14,26,43,.08);padding:22px;position:sticky;top:78px;max-height:calc(100dvh - 94px);
+  --card:#fff;--panel:#F6F8FB;--line:#C9D0DB;--ink:#0E1A2B;--dim:#3E4859;--faint:#5A6478;--gold:#E5A11A;scrollbar-color:#C9D0DB transparent}
+#inputs .lh{font-family:Fraunces,serif;font-weight:700;font-size:26px;color:#0E1A2B;margin:0}
+#inputs .lsub{margin:4px 0 14px;font-size:14px;color:#3E4859}
 .dealgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .dealgrid .wide{grid-column:1/-1}
-.dl{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:#C7CFDC}
-#inputs .tin{font-size:16px;font-weight:600;padding:10px;border-radius:10px;min-width:0}
-#inputs .tin:focus{border-color:#E5A11A;box-shadow:0 0 0 3px rgba(229,161,26,.25)}
-#inputs .lbl{color:#9AA6BA;letter-spacing:.02em;text-transform:none;font-size:13px;margin:14px 0 6px}
-#inputs .seg{min-width:0;flex:1 1 calc(33.3% - 8px);font-size:13px;padding:8px 6px;border-radius:10px}
-#inputs .seg.on{background:#E5A11A;color:#0E1A2B}
-#inputs .mini{color:#9AA6BA;font-size:12.5px}
+.dl{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:#3E4859}
+#inputs .tin{font-size:16px;font-weight:600;padding:10px;border-radius:10px;min-width:0;background:#fff;color:#0E1A2B;border:1px solid #9AA6BA}
+#inputs .tin:focus{border-color:#1D3F8F;box-shadow:0 0 0 3px rgba(29,63,143,.15)}
+#inputs .lbl{color:#5A6478;letter-spacing:.02em;text-transform:none;font-size:13px;margin:14px 0 6px}
+#inputs .seg{min-width:calc(33.3% - 8px);flex:1 1 calc(33.3% - 8px);font-size:13px;padding:8px 6px;border-radius:10px;background:#fff;color:#3E4859;border:1px solid #C9D0DB}
+#inputs .seg.on{background:#0E1A2B;color:#fff;border-color:#0E1A2B}
+#inputs .mini{color:#5A6478;font-size:12.5px}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
-.tile{text-align:left;padding:12px;border-radius:12px;background:transparent;border:2px dashed #3A4860;color:#C7CFDC;display:flex;flex-direction:column;gap:4px;cursor:pointer;min-width:0;transition:border-color .12s}
-.tile:hover{border-color:#5A6A86}
-.tile:focus-visible{outline:3px solid #E5A11A;outline-offset:2px}
-.tile.on{background:#1A2436;border:2px solid var(--sc);color:#fff}
+.tile{text-align:left;padding:12px;border-radius:12px;background:#fff;border:2px dashed #C9D0DB;color:#3E4859;display:flex;flex-direction:column;gap:4px;cursor:pointer;min-width:0;transition:border-color .12s}
+.tile:hover{border-color:#9AA6BA}
+.tile:focus-visible{outline:3px solid #1D3F8F;outline-offset:2px}
+.tile.on{background:#F6F8FB;border:2px solid var(--sc);color:#0E1A2B;box-shadow:inset 4px 0 0 var(--sc)}
 .tile .tn{font-size:14px;font-weight:700}
-.tile .ta{font-size:17px;font-weight:700;color:#9AA6BA}
-.tile.on .ta{font-family:Fraunces,serif;font-size:19px;color:#fff}
-.tile .th{font-size:13px;line-height:1.35;color:#9AA6BA}
-.tile .tov{margin-top:4px;width:100%;box-sizing:border-box;background:#0F1623;border:1px solid #3A4860;border-radius:8px;color:#fff;padding:7px 8px;font:600 16px 'Instrument Sans',sans-serif;outline:none}
+.tile .ta{font-size:17px;font-weight:700;color:#5A6478}
+.tile.on .ta{font-family:Fraunces,serif;font-size:19px;color:#0E1A2B}
+.tile .th{font-size:13px;line-height:1.35;color:#5A6478}
+.tile .tov{margin-top:4px;width:100%;box-sizing:border-box;background:#fff;border:1px solid #C9D0DB;border-radius:8px;color:#0E1A2B;padding:7px 8px;font:600 16px 'Instrument Sans',sans-serif;outline:none}
 .tile .tov:focus{border-color:var(--sc)}
-.fixfirst{margin-top:12px;background:#2A1820;border:1px solid #7A2E3E;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;color:#F3D9DE}
-.fixfirst b{color:#FF8A8A}
-#inputs details.asm{background:#1A2436;border-color:#3A4860}
-#inputs details.asm summary{color:#C7CFDC}
-#inputs .exbtn{margin:0 0 12px;border:1px dashed #E5A11A;background:transparent;color:#F2C46A;font-size:14px}
-#inputs .exbanner{margin:-2px 0 12px;background:rgba(33,181,151,.1);border-color:rgba(33,181,151,.45);color:#C7CFDC}
-#inputs .exbanner b{color:#7EE0C8}
+.fixfirst{margin-top:12px;background:#FDECEC;border:1px solid #EBA5A5;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;color:#5C1414}
+.fixfirst b{color:#C62828}
+#inputs details.asm{background:#F6F8FB;border-color:#D5DBE5}
+#inputs details.asm summary{color:#3E4859}
+#inputs .asmrow{color:#3E4859}
+#inputs .asmrow input{background:#fff;color:#0E1A2B;border-color:#C9D0DB}
+#inputs .exbtn{margin:0 0 12px;border:1px dashed #B7860B;background:#FDF4E1;color:#6B4A00;font-size:14px}
+#inputs .exbanner{margin:-2px 0 12px;background:#EAF6F2;border-color:#A8D9CB;color:#3E4859}
+#inputs .exbanner b{color:#0E7C66}
+#inputs .tipbox{background:#0E1A2B;color:#fff}
 #runBtn{display:none}
 #miniSum{display:none}
 .sheet{background:#fff;border-radius:6px;box-shadow:0 1px 0 #C9D0DB,0 18px 40px rgba(14,26,43,.12);padding:36px 40px;color:#0E1A2B}
@@ -596,7 +599,7 @@ function profNote(){$('profNote').textContent=PROFILES.find(p=>p[0]===sel.prof)[
 function tipOf(k){return k==='senior'?'Sized by NOI at a '+(+A.dscr).toFixed(2)+' DSCR':SRC[k].tip;}
 function renderSrc(){
   $('srcList').innerHTML=Object.keys(SRC).map(k=>{const s=SRC[k];const on=sel.on.has(k);
-    return `<div class="tile ${on?'on':''}" data-k="${k}" role="button" tabindex="0" aria-pressed="${on}" style="--sc:${s.t}">
+    return `<div class="tile ${on?'on':''}" data-k="${k}" role="button" tabindex="0" aria-pressed="${on}" style="--sc:${s.c}">
       <span class="tn">${s.sn}</span><span class="ta" id="amt-${k}">${on?'':'+ Add'}</span><span class="th">${tipOf(k)}</span>
       ${on?`<input class="tov" type="number" inputmode="numeric" aria-label="Set the ${s.sn} amount" placeholder="Set amount" id="ovr-${k}" value="${sel.ovr[k]??''}">`:''}</div>`;}).join('');
   $('srcList').querySelectorAll('.tile').forEach(el=>{
